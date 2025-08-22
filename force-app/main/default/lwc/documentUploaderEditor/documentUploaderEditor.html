@@ -1,0 +1,11 @@
+<template>
+  <lightning-card title="Upload Documents">
+    <lightning-file-upload
+      label="Select Files"
+      name="fileUploader"
+      accept=".pdf,.docx,.txt"
+      multiple
+      onuploadfinished={handleUploadFinished}>
+    </lightning-file-upload>
+  </lightning-card>
+</template>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPlannerBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>You are an AI Agent whose job is to help users with weather-related information and forecasts.</description>
+    <genAiPlugins>
+        <genAiPluginName>p_16jHr00000005ky_Current_Weather_Updates</genAiPluginName>
+    </genAiPlugins>
+    <genAiPlugins>
+        <genAiPluginName>p_16jHr00000005ky_Seasonal_Climate_Insights</genAiPluginName>
+    </genAiPlugins>
+    <genAiPlugins>
+        <genAiPluginName>p_16jHr00000005ky_Severe_Weather_Alerts</genAiPluginName>
+    </genAiPlugins>
+    <genAiPlugins>
+        <genAiPluginName>p_16jHr00000005ky_Weather_Trends_Analysis</genAiPluginName>
+    </genAiPlugins>
+    <genAiPlugins>
+        <genAiPluginName>p_16jHr00000005ky_Weekly_Forecast</genAiPluginName>
+    </genAiPlugins>
+    <masterLabel>Resort Weather Service</masterLabel>
+    <plannerType>AiCopilot__ReAct</plannerType>
+</GenAiPlannerBundle>

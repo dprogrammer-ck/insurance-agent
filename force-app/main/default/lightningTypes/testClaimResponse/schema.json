@@ -1,0 +1,5 @@
+{
+  "title" : "Test Claim Response",
+  "description" : "Schema for the Response of the FNOL Claim Filing",
+  "lightning:type" : "@apexClassType/c__FNOLController$ClaimWrapper"
+}

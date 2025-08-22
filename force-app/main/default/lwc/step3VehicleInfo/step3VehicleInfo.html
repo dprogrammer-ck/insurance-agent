@@ -1,0 +1,23 @@
+<template>
+  <lightning-textarea
+    name="descriptionOfDamage"
+    label="Describe the Vehicle Damage"
+    value={localData.descriptionOfDamage}
+    required
+    onchange={handleChange}
+    >
+  </lightning-textarea>
+
+  <lightning-input
+    name="currentVehicleLocation"
+    label="Current Location of Vehicle"
+    value={localData.currentVehicleLocation}
+    required
+    onchange={handleChange}>
+  </lightning-input>
+
+  <div class="slds-m-top_medium">
+    <lightning-button type="button" label="Previous" onclick={handlePrev}></lightning-button>
+    <lightning-button type="button" class="slds-m-left_small" variant="brand" label="Next" onclick={handleNext}></lightning-button>
+  </div>
+</template>

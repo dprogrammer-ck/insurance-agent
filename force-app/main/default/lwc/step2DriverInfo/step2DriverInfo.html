@@ -1,0 +1,79 @@
+<!--
+  @description       : 
+  @author            : Debmallya Pathak
+  @group             : 
+  @last modified on  : 21-08-2025
+  @last modified by  : Debmallya Pathak
+-->
+<template>
+  <lightning-card title="Driver Information" icon-name="standard:contact">
+    <div class="slds-p-around_medium">
+      <div class="slds-grid slds-wrap slds-gutters">
+        <template for:each={drivers} for:item="driver">
+          <div key={driver.id} class="slds-col slds-size_1-of-2 slds-p-around_small">
+            <div class={driver.className}
+                 onclick={handleDriverSelect}
+                 data-id={driver.id}>
+              <div class="slds-text-heading_small">{driver.label}</div>
+            </div>
+          </div>
+        </template>
+      </div>
+
+      <!-- Is Other Driver Checkbox -->
+      <lightning-input
+        type="checkbox"
+        label="Is this a different driver?"
+        name="isOtherDriver"
+        checked={localData.isOtherDriver}
+        onchange={handleChange}>
+      </lightning-input>
+
+      <!-- Other Driver Info -->
+      <template if:true={localData.isOtherDriver}>
+        <lightning-input
+          label="Other Driver First Name"
+          data-id="otherDriverFirstName"
+          name="otherDriverFirstName"
+          value={localData.otherDriverFirstName}
+          onchange={handleChange}>
+        </lightning-input>
+
+        <lightning-input
+          label="Other Driver Last Name"
+          data-id="otherDriverLastName"
+          name="otherDriverLastName"
+          value={localData.otherDriverLastName}
+          onchange={handleChange}>
+        </lightning-input>
+      </template>
+
+      <!-- Is Driver Injured -->
+      <lightning-combobox
+        name="isDriverInjured"
+        label="Was the driver injured?"
+        value={localData.isDriverInjured}
+        options={injuryOptions}
+        onchange={handleChange}
+        required>
+      </lightning-combobox>
+
+      <!-- Injury Description -->
+      <template if:true={isInjuryVisible}>
+        <lightning-textarea
+          name="driverInjuryDescription"
+          data-id="driverInjuryDescription"
+          label="Describe the injury"
+          value={localData.driverInjuryDescription}
+          onchange={handleChange}>
+        </lightning-textarea>
+      </template>
+
+      <!-- Navigation Buttons -->
+      <div class="slds-m-top_medium">
+        <lightning-button label="Previous" onclick={handlePrev}></lightning-button>
+        <lightning-button variant="brand" class="slds-m-left_small" label="Next" onclick={handleNext}></lightning-button>
+      </div>
+    </div>
+  </lightning-card>
+</template>

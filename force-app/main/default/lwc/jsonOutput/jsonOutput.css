@@ -1,0 +1,192 @@
+.collapsible-section {
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+    background: #fff;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+/* Section header */
+.section-header {
+    font-size: 1.2rem;
+    font-weight: 600;
+    padding: 0.5rem 0;
+    border-bottom: 2px solid #d8dde6;
+    cursor: pointer;
+}
+
+/* VEHICLE CARD */
+.vehicle-card {
+    border: 1px solid #d8dde6;
+    border-radius: 0.5rem;
+    margin-bottom: 1rem;
+    overflow: hidden;
+    background: #ffffff;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+/* Vehicle Header */
+.vehicle-header {
+    background: #f4f6f9;
+    color: #16325c;
+    font-weight: 600;
+    padding: 0.75rem 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+
+.vehicle-title {
+    font-size: 1.05rem;
+}
+
+/* Vehicle Details */
+.vehicle-details {
+    padding: 0.75rem 1rem;
+    border-top: 1px solid #d8dde6;
+    background: #fafbfc;
+}
+
+/* COVERAGE CARD */
+.coverage-title {
+    font-weight: 600;
+    margin-top: 1rem;
+    color: #0070d2;
+}
+
+.coverage-card {
+    background: #ffffff;
+    border: 1px solid #d8dde6;
+    border-radius: 0.35rem;
+    padding: 0.5rem 0.75rem;
+    margin-top: 0.5rem;
+}
+
+.coverage-header {
+    display: flex;
+    justify-content: space-between;
+    align-self: center;
+    row-gap: 50%;
+    font-weight: 500;
+}
+
+.premium-tag {
+    background: #e5f3ff;
+    color: #0070d2;
+    padding: 0.15rem 0.5rem;
+    border-radius: 0.25rem;
+    font-size: 0.85rem;
+}
+
+/* DEDUCTIBLE LIST */
+.deductible-list {
+    list-style: none;
+    padding-left: 1rem;
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+}
+
+.deductible-list li {
+    padding: 0.25rem 0;
+    border-left: 3px solid #d8dde6;
+    margin-bottom: 0.25rem;
+    padding-left: 0.5rem;
+}
+
+
+
+
+.section-header:hover {
+    background: #e9eef4;
+}
+
+.section-body {
+    padding: 1rem;
+    border-top: 1px solid #ddd;
+}
+
+.toggle-icon {
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.detail-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.detail-list li {
+    padding: 0.25rem 0;
+}
+
+.indent {
+    margin-left: 1rem;
+}
+
+.sub-box {
+    border: 1px solid #eee;
+    border-radius: 4px;
+    padding: 0.75rem;
+    margin-bottom: 0.75rem;
+    background: #fafafa;
+}
+
+/* ===== CRISP CARD STYLE FOR NON-VEHICLE SECTIONS ===== */
+.crisp-card {
+    border: 1px solid #d8dde6;
+    border-radius: 0.5rem;
+    margin-bottom: 1rem;
+    background: #ffffff;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+/* Crisp Header for Non-Vehicle Sections */
+.crisp-header {
+    background: #f4f6f9;
+    color: #16325c;
+    font-weight: 600;
+    padding: 0.75rem 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    border-bottom: 1px solid #d8dde6;
+}
+
+.crisp-title {
+    font-size: 1.05rem;
+}
+
+/* Crisp Body */
+.crisp-body {
+    padding: 0.75rem 1rem;
+    background: #fafbfc;
+}
+
+/* List Styling Inside Crisp Body */
+.crisp-body ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.crisp-body li {
+    padding: 0.25rem 0;
+    border-left: 3px solid #d8dde6;
+    margin-bottom: 0.25rem;
+    padding-left: 0.5rem;
+    font-size: 0.9rem;
+}
+
+/* Highlight for section hover */
+.crisp-header:hover {
+    background: #e9eef4;
+}
+
+/* Optional premium tags for summaries */
+.summary-premium {
+    background: #e5f3ff;
+    color: #0070d2;
+    padding: 0.15rem 0.5rem;
+    border-radius: 0.25rem;
+    font-size: 0.85rem;
+}

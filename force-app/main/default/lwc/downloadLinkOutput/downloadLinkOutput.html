@@ -1,0 +1,32 @@
+<!--
+  @description       : Shows the download link for a generated Quote Document.
+  @author            : Debmallya Pathak
+  @group             : 
+  @last modified on  : 21-07-2025
+  @last modified by  : Debmallya Pathak
+-->
+<template>
+    <template if:true={hasValue}>
+        <div class="slds-box slds-m-bottom_medium">
+            <h2 class="slds-text-heading_medium slds-m-bottom_small custom-heading">
+                Quote Document Status
+            </h2>
+
+            <template if:true={hasDownloadLink}>
+                <p class="slds-m-bottom_small custom-text">
+                    Quote Document for <strong>{quoteName}</strong> has been successfully generated.
+                    You may download it using the button below:
+                </p>
+                <a href={publicUrl} target="_blank" class="slds-button slds-button_brand custom-button">
+                    Download {quoteName}
+                </a>
+            </template>
+
+            <template if:false={hasDownloadLink}>
+                <p class="slds-text-color_error">
+                    An error occurred. The download link for <strong>{quoteName}</strong> could not be generated.
+                </p>
+            </template>
+        </div>
+    </template>
+</template>

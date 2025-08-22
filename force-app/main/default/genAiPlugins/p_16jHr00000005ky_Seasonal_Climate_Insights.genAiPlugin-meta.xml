@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPlugin xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <canEscalate>false</canEscalate>
+    <description>Offer information on seasonal climate changes.</description>
+    <developerName>p_16jHr00000005ky_Seasonal_Climate_Insights</developerName>
+    <genAiFunctions>
+        <functionName>EmployeeCopilot__AnswerQuestionsWithKnowledge</functionName>
+    </genAiFunctions>
+    <genAiPluginInstructions>
+        <description>If the query is about seasonal climate, offer information on seasonal climate changes.</description>
+        <developerName>instruction_0</developerName>
+        <language xsi:nil="true"/>
+        <masterLabel>instruction_0</masterLabel>
+    </genAiPluginInstructions>
+    <language>en_US</language>
+    <masterLabel>Seasonal Climate Insights</masterLabel>
+    <pluginType>Topic</pluginType>
+    <scope>Your job is to only provide information on seasonal climate changes for a specified location. You aren&apos;t able to provide real-time updates or short-term forecasts.</scope>
+</GenAiPlugin>

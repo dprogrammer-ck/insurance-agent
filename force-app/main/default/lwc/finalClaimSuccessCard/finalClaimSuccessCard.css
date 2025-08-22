@@ -1,0 +1,55 @@
+.success-container {
+    text-align: center;
+    padding: 1.5rem;
+}
+
+.success-icon {
+    margin-bottom: 1rem;
+}
+
+.success-message {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #2e844a;
+    margin-bottom: 0.5rem;
+}
+
+.claim-link a {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #0176d3;
+    text-decoration: none;
+}
+
+.claim-link a:hover {
+    text-decoration: underline;
+}
+
+.preview-card {
+    background: #f3f6f9;
+    padding: 1rem;
+    margin-top: 1.5rem;
+    border-radius: 0.5rem;
+    text-align: left;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.preview-title {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    border-bottom: 1px solid #d8dde6;
+    padding-bottom: 0.25rem;
+}
+
+.preview-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.25rem 0;
+}
+
+.preview-label {
+    font-weight: 500;
+    word-break: keep-all;
+    color: #5f5f5f;
+}

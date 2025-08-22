@@ -1,0 +1,60 @@
+[
+  {
+    "attributes": {
+      "type": "ClaimParticipant",
+      "url": "/services/data/v63.0/sobjects/ClaimParticipant/0aSHr000000Ztc3MAC"
+    },
+    "Id": "0aSHr000000Ztc3MAC",
+    "IsDeleted": false,
+    "Name": "CP-00000007",
+    "CurrencyIsoCode": "USD",
+    "CreatedDate": "2025-06-01T19:04:58.000+0000",
+    "CreatedById": "005Hr00000IZQgvIAH",
+    "LastModifiedDate": "2025-06-01T19:04:58.000+0000",
+    "LastModifiedById": "005Hr00000IZQgvIAH",
+    "SystemModstamp": "2025-06-01T19:04:58.000+0000",
+    "MayEdit": true,
+    "IsLocked": false,
+    "LastViewedDate": "2025-06-01T19:05:01.000+0000",
+    "LastReferencedDate": "2025-06-01T19:05:01.000+0000",
+    "ClaimId": "0ZkHr000000t8YsKAI",
+    "ParticipantAccountId": "001Hr00002DDBeRIAX",
+    "ParticipantContactId": null,
+    "Roles": "Involved Driver",
+    "SourceSystemIdentifier": null,
+    "SourceSystem": null,
+    "IsInjured": true,
+    "InsurancePolicyParticipantId": null,
+    "FinServ__Household__c": null,
+    "External_ID__c": null
+  },
+  {
+    "attributes": {
+      "type": "ClaimParticipant",
+      "url": "/services/data/v63.0/sobjects/ClaimParticipant/0aSHr000000ZtbyMAC"
+    },
+    "Id": "0aSHr000000ZtbyMAC",
+    "IsDeleted": false,
+    "Name": "CP-00000006",
+    "CurrencyIsoCode": "USD",
+    "CreatedDate": "2025-06-01T19:04:05.000+0000",
+    "CreatedById": "005Hr00000IZQgvIAH",
+    "LastModifiedDate": "2025-06-01T19:15:58.000+0000",
+    "LastModifiedById": "005Hr00000IZQgvIAH",
+    "SystemModstamp": "2025-06-01T19:15:58.000+0000",
+    "MayEdit": true,
+    "IsLocked": false,
+    "LastViewedDate": "2025-07-09T11:11:59.000+0000",
+    "LastReferencedDate": "2025-07-09T11:11:59.000+0000",
+    "ClaimId": "0ZkHr000000t8YsKAI",
+    "ParticipantAccountId": "001Hr00002C1yAdIAJ",
+    "ParticipantContactId": "003Hr00002nrkGjIAI",
+    "Roles": "First Party Claimant;Insured",
+    "SourceSystemIdentifier": null,
+    "SourceSystem": null,
+    "IsInjured": true,
+    "InsurancePolicyParticipantId": "0aoHr000000suEOIAY",
+    "FinServ__Household__c": null,
+    "External_ID__c": null
+  }
+]

@@ -1,0 +1,50 @@
+<!--
+  @description       : 
+  @author            : Debmallya Pathak
+  @group             : 
+  @last modified on  : 21-08-2025
+  @last modified by  : Debmallya Pathak
+-->
+<template>
+  <lightning-card title="Claim Submitted" icon-name="utility:success">
+    <div class="success-container">
+
+      <!-- Success Icon -->
+      <div class="success-icon">
+        <lightning-icon icon-name="utility:check" size="large" variant="success"></lightning-icon>
+      </div>
+
+      <!-- Success Message -->
+      <p class="success-message">
+        🎉 Your claim has been successfully created!
+      </p>
+
+      <!-- Claim Link -->
+      <p class="claim-link">
+        <a href={claimUrl} target="_blank">View Claim <strong>{claimNumber}</strong></a>
+      </p>
+
+      <!-- Claim Preview -->
+      <div class="preview-card">
+        <p class="preview-title">Claim Preview</p>
+        <div class="preview-row">
+          <span class="preview-label">Policy:</span>
+          <span>{localData.policyName}</span>
+        </div>
+        <div class="preview-row">
+          <span class="preview-label">Incident:</span>
+          <span>{claimData.incidentDescription}</span>
+        </div>
+        <div class="preview-row">
+          <span class="preview-label">Location:</span>
+          <span>{claimData.incidentLocation}</span>
+        </div>
+        <div class="preview-row">
+          <span class="preview-label">Date:</span>
+          <span>{claimData.incidentDate}</span>
+        </div>
+      </div>
+
+    </div>
+  </lightning-card>
+</template>

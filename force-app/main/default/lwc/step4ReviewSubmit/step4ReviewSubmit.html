@@ -1,0 +1,54 @@
+<template>
+  <lightning-card title="Review & Submit" icon-name="action:preview">
+    <div class="slds-p-around_medium">
+
+      <!-- File Upload -->
+      <lightning-file-upload
+        name="fileUploader"
+        label="Upload Claim Documents"
+        accept=".pdf,.doc,.docx,.png,.jpg,.jpeg"
+        multiple
+        onuploadfinished={handleUploadFinished}>
+      </lightning-file-upload>
+
+      <!-- Uploaded Files -->
+<template if:true={uploadedFiles.length}>
+  <p class="slds-m-top_medium"><strong>Uploaded Files:</strong></p>
+  <div class="slds-grid slds-wrap slds-m-left_medium">
+    <template for:each={uploadedFiles} for:item="file">
+      <div key={file.contentVersionId} class="uploaded-file-block slds-col slds-size_1-of-1">
+        <p class="file-name">{file.fileName}</p>
+      </div>
+    </template>
+  </div>
+</template>
+
+<!-- Loading Spinner -->
+<template if:true={isLoading}>
+  <div class="spinner-container">
+    <lightning-spinner alternative-text="Analyzing images..." size="medium" variant="brand"></lightning-spinner>
+  </div>
+</template>
+
+<!-- AI Assessment Result -->
+<template if:true={assessment}>
+  <div class="assessment-block">
+    <p><strong>Is Vehicle Drivable:</strong> {assessment.isVehicleDrivable}</p>
+    <p><strong>Severity of Damage:</strong> {assessment.severityOfDamage}</p>
+  </div>
+</template>
+
+<!-- Action Buttons -->
+<div class="action-buttons">
+  <lightning-button label="Previous" onclick={handlePrev}></lightning-button>
+  <lightning-button
+    variant="brand"
+    label="Save Claim"
+    onclick={handleSubmit}
+    disabled={submitDisabled}>
+  </lightning-button>
+</div>
+
+    </div>
+  </lightning-card>
+</template>

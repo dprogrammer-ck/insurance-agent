@@ -1,0 +1,56 @@
+[
+  {
+    "attributes": {
+      "type": "InsurancePolicyMemberAsset",
+      "url": "/services/data/v63.0/sobjects/InsurancePolicyMemberAsset/0c3Hr000000Ck0IIAS"
+    },
+    "Id": "0c3Hr000000Ck0IIAS",
+    "IsDeleted": false,
+    "Name": "IPMA-00000001",
+    "CurrencyIsoCode": "USD",
+    "CreatedDate": "2025-03-19T07:33:19.000+0000",
+    "CreatedById": "005Hr00000IZQgvIAH",
+    "LastModifiedDate": "2025-03-19T07:33:19.000+0000",
+    "LastModifiedById": "005Hr00000IZQgvIAH",
+    "SystemModstamp": "2025-03-19T07:33:19.000+0000",
+    "MayEdit": true,
+    "IsLocked": false,
+    "LastViewedDate": null,
+    "LastReferencedDate": null,
+    "InsurancePolicyAssetId": "0YWHr000000lE2BOAU",
+    "InsurancePolicyParticipantId": "0aoHr0000000zGNIAY",
+    "SourceSystemIdentifier": null,
+    "SourceSystem": null,
+    "IsAssetIsParent": false,
+    "InsurancePolicyId": "0YTHr00000024ssOAA",
+    "vlocity_ins_fsc__AttributesSelectedValues__c": "{\"adEmail\":\"radams@example.com\",\"adFirstName\":\"Rachel\",\"adLastName\":\"Adams\",\"adBirthdate\":\"1984-09-19T00:00:00.000Z\",\"adGender\":\"F\"}",
+    "vlocity_ins_fsc__InsurancePolicyId__c": "0YTHr00000024ss"
+  },
+  {
+    "attributes": {
+      "type": "InsurancePolicyMemberAsset",
+      "url": "/services/data/v63.0/sobjects/InsurancePolicyMemberAsset/0c3Hr000000Ck0HIAS"
+    },
+    "Id": "0c3Hr000000Ck0HIAS",
+    "IsDeleted": false,
+    "Name": "IPMA-00000002",
+    "CurrencyIsoCode": "USD",
+    "CreatedDate": "2025-03-19T07:33:19.000+0000",
+    "CreatedById": "005Hr00000IZQgvIAH",
+    "LastModifiedDate": "2025-03-19T07:33:19.000+0000",
+    "LastModifiedById": "005Hr00000IZQgvIAH",
+    "SystemModstamp": "2025-03-19T07:33:19.000+0000",
+    "MayEdit": true,
+    "IsLocked": false,
+    "LastViewedDate": null,
+    "LastReferencedDate": null,
+    "InsurancePolicyAssetId": "0YWHr000000lE2COAU",
+    "InsurancePolicyParticipantId": "0aoHr0000000zGOIAY",
+    "SourceSystemIdentifier": null,
+    "SourceSystem": null,
+    "IsAssetIsParent": false,
+    "InsurancePolicyId": "0YTHr00000024ssOAA",
+    "vlocity_ins_fsc__AttributesSelectedValues__c": "{\"adEmail\":\"randyadams@example.com\",\"adFirstName\":\"Randy\",\"adLastName\":\"Adams\",\"adBirthdate\":\"1972-09-23T00:00:00.000Z\",\"adGender\":\"M\"}",
+    "vlocity_ins_fsc__InsurancePolicyId__c": "0YTHr00000024ss"
+  }
+]

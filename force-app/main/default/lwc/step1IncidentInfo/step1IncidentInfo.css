@@ -1,0 +1,41 @@
+.selectable-card {
+  height: 120px;
+  column-gap: 3px ;
+  row-gap: 2px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: box-shadow 0.2s ease-in-out;
+  background-color: white;
+}
+
+.card-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 1em;
+  flex-wrap: wrap;
+  gap: 4px;
+
+}
+.selectable-card:hover {
+  box-shadow: 0 0 8px #0070d2;
+}
+
+.selectable-card.selected {
+  border: 2px solid #0070d2;
+  background-color: #e6f7ff;
+}
+
+.card-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card-label {
+  font-weight: bold;
+  font-size: 0.9rem;
+}

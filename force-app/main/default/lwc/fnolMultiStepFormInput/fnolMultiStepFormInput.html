@@ -1,0 +1,32 @@
+<template>
+  <lightning-card title="File a Claim" icon-name="standard:record">
+    <div class="slds-p-around_medium">
+      <c-step1-incident-info 
+        if:true={isStep1} 
+        form-data={claimWrapper}
+        onnext={handleNext}>
+      </c-step1-incident-info>
+
+      <c-step2-driver-info 
+        if:true={isStep2} 
+        form-data={claimWrapper}
+        onnext={handleNext} 
+        onprev={handlePrev}>
+      </c-step2-driver-info>
+
+      <c-step3-vehicle-info 
+        if:true={isStep3}
+        form-data={claimWrapper} 
+        onnext={handleNext} 
+        onprev={handlePrev}>
+      </c-step3-vehicle-info>
+
+      <c-step4-review-submit 
+        if:true={isStep4}
+        claim-data={claimWrapper}
+        onsubmit={handleFinalSubmit}
+        onprev={handlePrev}>
+      </c-step4-review-submit>
+    </div>
+  </lightning-card>
+</template>

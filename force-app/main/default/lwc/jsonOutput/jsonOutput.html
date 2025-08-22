@@ -1,0 +1,301 @@
+<template>
+    <template if:true={hasValue}>
+
+        <!-- ===== LEVEL TERM ===== -->
+        <template if:true={isLevelTerm}>
+
+            <!-- Quote Overview -->
+            <section class="crisp-card">
+                <div class="crisp-header" onclick={toggleSection} data-section="quoteOverview">
+                    <span class="crisp-title">Quote Overview</span>
+                    <span class="toggle-icon">{toggleIconQuoteOverview}</span>
+                </div>
+                <template if:true={isOpen.quoteOverview}>
+                    <div class="crisp-body">
+                        <ul>
+                            <li><strong>Name:</strong> {value.quoteOverview.quoteName}</li>
+                            <li><strong>Number:</strong> {value.quoteOverview.quoteNumber}</li>
+                            <li><strong>Status:</strong> {value.quoteOverview.status}</li>
+                            <li><strong>Type:</strong> {value.quoteOverview.quoteType}</li>
+                            <li><strong>Effective Date:</strong> {value.quoteOverview.effectiveDate}</li>
+                            <li><strong>Currency:</strong> {value.quoteOverview.currencyCode}</li>
+                        </ul>
+                    </div>
+                </template>
+            </section>
+
+            <!-- Products -->
+            <section class="crisp-card">
+                <div class="crisp-header" onclick={toggleSection} data-section="products">
+                    <span class="crisp-title">Products</span>
+                    <span class="toggle-icon">{toggleIconProducts}</span>
+                </div>
+                <template if:true={isOpen.products}>
+                    <div class="crisp-body">
+                        <template for:each={productsWithFormattedPremiums} for:item="product">
+                            <div key={product.productName} class="sub-box">
+                                <p><strong>Product Name:</strong> {product.productName}</p>
+                                <p><strong>Total Premium:</strong> {product.totalPremium}</p>
+
+                                <!-- Breakdown -->
+                                <template if:true={product.breakdown}>
+                                    <h3>Breakdown</h3>
+                                    <ul>
+                                        <li><strong>Base Premium:</strong> {product.breakdown.BasePremium}</li>
+                                        <li><strong>ADB Premium:</strong> {product.breakdown.ADBPremium}</li>
+                                        <li><strong>ADD Premium:</strong> {product.breakdown.ADDPremium}</li>
+                                        <li><strong>WOP Premium:</strong> {product.breakdown.WOPPremium}</li>
+                                        <li><strong>30 Year Premium:</strong> {product.breakdown.Premium_30Year}</li>
+                                        <li><strong>20 Year Premium:</strong> {product.breakdown.Premium_20Year}</li>
+                                        <li><strong>10 Year Premium:</strong> {product.breakdown.Premium_10Year}</li>
+                                    </ul>
+                                </template>
+
+                                <!-- Coverages -->
+                                <template if:true={product.coverages}>
+                                    <h3>Coverages</h3>
+                                    <ul>
+                                        <template for:each={product.coverages} for:item="coverage">
+                                            <li key={coverage.productName}>
+                                                <strong>{coverage.productName}</strong>
+                                                <ul>
+                                                    <template if:true={coverage.totalPremium}>
+                                                        <li><strong>Premium:</strong> {coverage.totalPremium}</li>
+                                                    </template>
+                                                    <template if:true={coverage.faceAmount}>
+                                                        <li><strong>Face Amount:</strong> {coverage.faceAmount}</li>
+                                                    </template>
+                                                    <template if:true={coverage.termLength}>
+                                                        <li><strong>Term Length:</strong> {coverage.termLength}</li>
+                                                    </template>
+                                                </ul>
+                                            </li>
+                                        </template>
+                                    </ul>
+                                </template>
+
+                                <!-- Riders -->
+                                <template if:true={product.riders}>
+                                    <h3>Riders</h3>
+                                    <ul>
+                                        <template for:each={product.riders} for:item="rider">
+                                            <li key={rider.productName}>
+                                                <strong>{rider.productName}</strong> - Premium: {rider.totalPremium}
+                                            </li>
+                                        </template>
+                                    </ul>
+                                </template>
+                            </div>
+                        </template>
+                    </div>
+                </template>
+            </section>
+
+            <!-- Insured Lives -->
+            <section class="crisp-card">
+                <div class="crisp-header" onclick={toggleSection} data-section="insuredLives">
+                    <span class="crisp-title">Insured Lives</span>
+                    <span class="toggle-icon">{toggleIconInsuredLives}</span>
+                </div>
+                <template if:true={isOpen.insuredLives}>
+                    <div class="crisp-body">
+                        <template for:each={insuredLivesWithKey} for:item="life">
+                            <div key={life._key} class="sub-box">
+                                <ul>
+                                    <li><strong>Gender:</strong> {life.gender}</li>
+                                    <li><strong>Smoker Status:</strong> {life.smokerStatus}</li>
+                                    <li><strong>Cancer Status:</strong> {life.cancerStatus}</li>
+                                </ul>
+                            </div>
+                        </template>
+                    </div>
+                </template>
+            </section>
+
+            <!-- Beneficiaries -->
+            <section class="crisp-card">
+                <div class="crisp-header" onclick={toggleSection} data-section="beneficiaries">
+                    <span class="crisp-title">Beneficiaries</span>
+                    <span class="toggle-icon">{toggleIconBeneficiaries}</span>
+                </div>
+                <template if:true={isOpen.beneficiaries}>
+                    <div class="crisp-body">
+                        <template for:each={beneficiariesWithKey} for:item="ben">
+                            <div key={ben._key} class="sub-box">
+                                <ul>
+                                    <li><strong>Name:</strong> {ben.firstName} {ben.lastName}</li>
+                                    <li><strong>DOB:</strong> {ben.dob}</li>
+                                </ul>
+                            </div>
+                        </template>
+                    </div>
+                </template>
+            </section>
+
+            <!-- Premium Summary -->
+            <section class="crisp-card">
+                <div class="crisp-header" onclick={toggleSection} data-section="premiumSummaryLT">
+                    <span class="crisp-title">Premium Summary</span>
+                    <span class="toggle-icon">{toggleIconPremiumSummaryLT}</span>
+                </div>
+                <template if:true={isOpen.premiumSummaryLT}>
+                    <div class="crisp-body">
+                        <ul>
+                            <template if:true={formattedStandardPremium}>
+                                <li><strong>Standard Premium:</strong> <span class="summary-premium">{formattedStandardPremium}</span></li>
+                            </template>
+                            <template if:true={formattedTotalTax}>
+                                <li><strong>Total Tax:</strong> <span class="summary-premium">{formattedTotalTax}</span></li>
+                            </template>
+                            <template if:true={formattedTotalPremium}>
+                                <li><strong>Total Premium:</strong> <span class="summary-premium">{formattedTotalPremium}</span></li>
+                            </template>
+                        </ul>
+                    </div>
+                </template>
+            </section>
+        </template>
+
+        <!-- ===== AUTO QUOTE ===== -->
+        <template if:true={isAutoQuote}>
+
+            <!-- Quote Overview -->
+            <section class="crisp-card">
+                <div class="crisp-header" onclick={toggleSection} data-section="quoteOverviewAuto">
+                    <span class="crisp-title">Quote Overview</span>
+                    <span class="toggle-icon">{toggleIconQuoteOverviewAuto}</span>
+                </div>
+                <template if:true={isOpen.quoteOverviewAuto}>
+                    <div class="crisp-body">
+                        <ul>
+                            <template if:true={value.quoteOverview.quoteName}><li><strong>Name:</strong> {value.quoteOverview.quoteName}</li></template>
+                            <template if:true={value.quoteOverview.quoteNumber}><li><strong>Number:</strong> {value.quoteOverview.quoteNumber}</li></template>
+                            <template if:true={value.quoteOverview.status}><li><strong>Status:</strong> {value.quoteOverview.status}</li></template>
+                            <template if:true={value.quoteOverview.quoteType}><li><strong>Type:</strong> {value.quoteOverview.quoteType}</li></template>
+                            <template if:true={value.quoteOverview.effectiveDate}><li><strong>Effective Date:</strong> {value.quoteOverview.effectiveDate}</li></template>
+                            <template if:true={value.quoteOverview.currencyCode}><li><strong>Currency:</strong> {value.quoteOverview.currencyCode}</li></template>
+                        </ul>
+                    </div>
+                </template>
+            </section>
+
+            <!-- Vehicles -->
+
+
+<section class="crisp-card">
+    <div class="crisp-header" onclick={toggleSection} data-section="vehicles">
+        <span class="crisp-title">Vehicles</span>
+        <span class="toggle-icon">{toggleIconVehicles}</span>
+    </div>
+    <template if:true={isOpen.vehicles}>
+        <template for:each={vehiclesWithCoverageKeys} for:item="vehicle">
+            <div key={vehicle._key} class="vehicle-card">
+
+                <!-- Car Name Header -->
+                <div class="vehicle-header" onclick={toggleVehicle} data-vehicle={vehicle._key}>
+                    <span class="vehicle-title">
+                        {vehicle.vehicleYear} {vehicle.vehicleMake} {vehicle.vehicleModel}
+                    </span>
+                    <span class="toggle-icon">{vehicle.toggleIcon}</span>
+                </div>
+
+                <!-- Vehicle Details -->
+                <template if:true={vehicle.isOpen}>
+                    <div class="vehicle-details">
+                        <ul>
+                            <template if:true={vehicle.vehicleValue}>
+                                <li><strong>Vehicle Value:</strong> {vehicle.vehicleValue}</li>
+                            </template>
+                            <template if:true={vehicle.vin}>
+                                <li><strong>VIN:</strong> {vehicle.vin}</li>
+                            </template>
+                        </ul>
+
+                        <!-- Coverages -->
+                        <template if:true={vehicle.coverages}>
+                            <h3 class="coverage-title">Coverages</h3>
+                            <template for:each={vehicle.coverages} for:item="coverage">
+                                <div key={coverage._key} class="coverage-card">
+                                    <div class="coverage-header">
+                                        <span>{coverage.productName}</span>
+                                        <template if:true={coverage.totalPremium}>
+                                            <span class="premium-tag">{coverage.totalPremium}</span>
+                                        </template>
+                                    </div>
+
+                                    <!-- Deductibles -->
+                                    <template if:true={coverage.deductibleArray}>
+                                        <ul class="deductible-list">
+                                            <template for:each={coverage.deductibleArray} for:item="deductible">
+                                                <template if:true={deductible.key}>
+                                                    <li key={deductible.key}>
+                                                        <strong>{deductible.key}:</strong> {deductible.value}
+                                                    </li>
+                                                </template>
+                                            </template>
+                                        </ul>
+                                    </template>
+                                </div>
+                            </template>
+                        </template>
+                    </div>
+                </template>
+            </div>
+        </template>
+    </template>
+</section>
+
+            <!-- Drivers -->
+            <section class="crisp-card">
+                <div class="crisp-header" onclick={toggleSection} data-section="drivers">
+                    <span class="crisp-title">Drivers</span>
+                    <span class="toggle-icon">{toggleIconDrivers}</span>
+                </div>
+                <template if:true={isOpen.drivers}>
+                    <div class="crisp-body">
+                        <template for:each={value.drivers} for:item="driver">
+                            <div key={driver.firstName} class="sub-box">
+                                <ul>
+                                    <template if:true={driver.firstName}><li><strong>Name:</strong> {driver.firstName} {driver.lastName}</li></template>
+                                    <template if:true={driver.gender}><li><strong>Gender:</strong> {driver.gender}</li></template>
+                                    <template if:true={driver.dob}><li><strong>DOB:</strong> {driver.dob}</li></template>
+                                </ul>
+                            </div>
+                        </template>
+                    </div>
+                </template>
+            </section>
+
+            <!-- Premium Summary -->
+            <section class="crisp-card">
+                <div class="crisp-header" onclick={toggleSection} data-section="premiumSummaryAuto">
+                    <span class="crisp-title">Premium Summary</span>
+                    <span class="toggle-icon">{toggleIconPremiumSummaryAuto}</span>
+                </div>
+                <template if:true={isOpen.premiumSummaryAuto}>
+                    <div class="crisp-body">
+                        <ul>
+                            <template if:true={formattedStandardPremium}>
+                                <li><strong>Standard Premium:</strong> <span class="summary-premium">{formattedStandardPremium}</span></li>
+                            </template>
+                            <template if:true={formattedTotalTax}>
+                                <li><strong>Total Tax:</strong> <span class="summary-premium">{formattedTotalTax}</span></li>
+                            </template>
+                            <template if:true={formattedTotalPremium}>
+                                <li><strong>Total Premium:</strong> <span class="summary-premium">{formattedTotalPremium}</span></li>
+                            </template>
+                        </ul>
+                    </div>
+                </template>
+            </section>
+        </template>
+    </template>
+
+    <template if:false={hasValue}>
+        <p>No quote summary data available.</p>
+    </template>
+</template>
+
+
+
+

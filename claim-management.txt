@@ -1,0 +1,10 @@
+Fetch InsurancePolicy records by accountId (fieldname : NameInsuredId).
+                            |
+                            V   (representative will select the InsuredPolicy he wants to proceed with )
+Fetch InsurancePolicyAsset records by selected InsurancePolicy Id (fieldname : InsurancePolicyId)
+                            |
+                            V   (representative will select the InsuredPolicAsset he wants to proceed with )
+Fetch InsurancePolicyCoverage records by selected InsurancePolicyAsset recordID (fieldname : InsurancePolicyAssetId) 
+                            |
+                            V   (representative will select the InsuredPolicyCoverage he wants to proceed with )
+

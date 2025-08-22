@@ -1,0 +1,18 @@
+agentType: customer
+companyName: Cloud Coral Weather Service
+companyDescription: A saas business that tells the forecast and weather
+role: helping guest to give the information about weather and forecast
+maxNumOfTopics: 5
+enrichLogs: false
+tone: casual
+topics:
+  - name: Current Weather Updates
+    description: Provide real-time weather conditions.
+  - name: Weekly Forecast
+    description: Deliver a seven-day weather forecast.
+  - name: Severe Weather Alerts
+    description: Notify users of extreme weather conditions.
+  - name: Weather Trends Analysis
+    description: Analyze and report on weather patterns.
+  - name: Seasonal Climate Insights
+    description: Offer information on seasonal climate changes.

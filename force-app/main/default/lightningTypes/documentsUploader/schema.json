@@ -1,0 +1,5 @@
+{
+  "title" : "Document Uploader Input",
+  "description" : "Schema for the Request of the Document Uploader",
+  "lightning:type" : "@apexClassType/c__DocumentUploadActionController$ClaimDocument"
+}

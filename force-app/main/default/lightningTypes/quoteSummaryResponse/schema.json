@@ -1,0 +1,5 @@
+{
+  "title" : "Quote Summary Response",
+  "description" : "Schema for the response of the Quote Summary generation",
+  "lightning:type" : "@apexClassType/c__QuoteSummaryWrapper"
+}

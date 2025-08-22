@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>64.0</apiVersion>
+    <isExposed>true</isExposed>
+    <masterLabel>Claim Action Input</masterLabel>
+    <description>Lightning Web Component for creating insurance claims with file upload support</description>
+    <targets>
+        <target>lightning__AgentforceInput</target>
+        <target>lightning__AgentforceOutput</target>
+    </targets>
+    <targetConfigs>
+      <targetConfig targets="lightning__AgentforceInput">
+        <targetType name="c__fnolClaimRequest"/>
+      </targetConfig>
+    </targetConfigs>
+</LightningComponentBundle>

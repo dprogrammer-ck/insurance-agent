@@ -1,0 +1,30 @@
+.custom-button {
+    background-color: white;
+    color: #0070d2;
+    border: 1px solid #0070d2;
+    padding: 0.5rem 1rem;
+    border-radius: 0.25rem;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-block;
+    transition: background-color 0.2s ease;
+}
+
+.custom-button:hover {
+    background-color: #f3f2f2;
+    text-decoration: none;
+    color: #005fb2;
+}
+
+.custom-heading {
+    color: #2e2e2e;
+}
+
+.custom-text {
+    color: #4b4b4b;
+    font-size: 0.95rem;
+}
+
+.root{
+    display: none;
+}

@@ -1,0 +1,16 @@
+.driver-card {
+  cursor: pointer;
+  border-radius: 0.5rem;
+  transition: all 0.2s ease-in-out;
+}
+
+.driver-card:hover {
+  background-color: #f3f2f2;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+}
+
+.driver-card-selected {
+  border: 2px solid #1589ee;
+  background-color: #e8f4ff;
+  box-shadow: 0 0 6px rgba(21,137,238,0.5);
+}

@@ -1,0 +1,5 @@
+{
+  "title" : "Quote Download Link Response",
+  "description" : "Schema for the response of the Quote Download Link generation",
+  "lightning:type" : "@apexClassType/c__QuoteLinkController$QuoteDownloadLinkWrapper"
+}
