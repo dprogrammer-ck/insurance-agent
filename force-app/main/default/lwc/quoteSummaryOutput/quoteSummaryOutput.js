@@ -1,6 +1,6 @@
-import { LightningElement, api } from 'lwc';
+import { LightningElement,api } from 'lwc';
 
-export default class JsonOutput extends LightningElement {
+export default class QuoteSummaryOutput extends LightningElement {
     @api value; // The full QuoteSummaryWrapper object passed as `value`
 
     isOpen = {
@@ -184,9 +184,9 @@ toggleVehicle(event) {
                       ADBPremium: this.formatCurrency(product.breakdown.adbPremium),
                       ADDPremium: this.formatCurrency(product.breakdown.addPremium),
                       WOPPremium: this.formatCurrency(product.breakdown.wopPremium),
-                      Premium_10Year: this.formatCurrency(product.breakdown.PremiumTenYear),
-                      Premium_20Year: this.formatCurrency(product.breakdown.PremiumTwentyYear),
-                      Premium_30Year: this.formatCurrency(product.breakdown.PremiumThirtyYear)
+                      Premium_10Year: this.formatCurrency(product.breakdown.premiumTenYear),
+                      Premium_20Year: this.formatCurrency(product.breakdown.premiumTwentyYear),
+                      Premium_30Year: this.formatCurrency(product.breakdown.premiumThirtyYear)
                   }
                 : null;
 

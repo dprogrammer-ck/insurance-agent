@@ -2,7 +2,7 @@
   "renderer" : {
     "componentOverrides" : {
       "$" : {
-        "definition" : "c/jsonOutput"
+        "definition" : "c/quoteSummaryOutput"
       }
     }
   }

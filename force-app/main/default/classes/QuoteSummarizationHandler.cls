@@ -28,7 +28,7 @@ public with sharing class QuoteSummarizationHandler {
             return responses; 
         }
         quoteRecord = [SELECT Id,
-                                    quoteType__c
+                            quoteType__c
                         FROM Quote 
                         WHERE Id = :quoteId 
                         WITH SECURITY_ENFORCED
